@@ -1,0 +1,11 @@
+data:
+  path: "Data/drug.csv"
+
+model:
+  dir: "Model"
+  filename: "drug_pipeline.skops"
+
+results:
+  dir: "Result"
+  metrics: "metrics.txt"
+  plot: "model_results.png"
