@@ -1,0 +1,55 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+.env/
+.env.bak/
+*.env
+
+# Data files
+data/
+Data/
+datasets/
+SharedFolder/Data/
+
+# Model and results
+Model/
+Results/
+*.skops
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.onnx
+
+# Logs and checkpoints
+logs/
+*.log
+*.txt
+
+# IDE settings
+.vscode/
+.idea/
+*.iml
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Docker
+*.pid
+*.tar
+.envrc
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
